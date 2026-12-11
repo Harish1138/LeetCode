@@ -18,6 +18,7 @@ A collection of LeetCode problem solutions, organized by topic and difficulty, t
 | [0036-valid-sudoku](https://github.com/Harish1138/LeetCode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Harish1138/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Harish1138/LeetCode/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/Harish1138/LeetCode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Harish1138/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Harish1138/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Harish1138/LeetCode/tree/master/0075-sort-colors) |
@@ -361,6 +362,7 @@ A collection of LeetCode problem solutions, organized by topic and difficulty, t
 | [0022-generate-parentheses](https://github.com/Harish1138/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Harish1138/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Harish1138/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/Harish1138/LeetCode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Harish1138/LeetCode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Harish1138/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0152-maximum-product-subarray](https://github.com/Harish1138/LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -562,6 +564,7 @@ A collection of LeetCode problem solutions, organized by topic and difficulty, t
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Harish1138/LeetCode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Harish1138/LeetCode/tree/master/0148-sort-list) |
 | [0190-reverse-bits](https://github.com/Harish1138/LeetCode/tree/master/0190-reverse-bits) |
 | [0324-wiggle-sort-ii](https://github.com/Harish1138/LeetCode/tree/master/0324-wiggle-sort-ii) |
