@@ -20,6 +20,7 @@ A collection of LeetCode problem solutions, organized by topic and difficulty, t
 | [0046-permutations](https://github.com/Harish1138/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Harish1138/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Harish1138/LeetCode/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Harish1138/LeetCode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/Harish1138/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Harish1138/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Harish1138/LeetCode/tree/master/0075-sort-colors) |
